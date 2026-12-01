@@ -1,57 +1,21 @@
-Scramble (5 moves): D B2 R2 R U2
+Scramble (1 moves): U2
 
 Scrambled Cube:
-         [o][y][y]
-         [b][y][y]
-         [b][w][w]
-[b][r][r][y][o][o][g][r][r][g][g][w]
-[o][r][r][g][g][y][o][o][g][w][b][b]
-[o][b][b][r][r][y][o][o][g][w][b][b]
-         [w][w][g]
-         [w][w][g]
-         [y][y][r]
+         [y][y][y]
+         [y][y][y]
+         [y][y][y]
+[o][o][o][b][b][b][r][r][r][g][g][g]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+         [w][w][w]
+         [w][w][w]
+         [w][w][w]
 
 
-Solution (4 moves): U2 R B2 D'
+Solution (1 moves): U2
 
 Step-by-Step Solution:
 Step 1:
-         [w][w][b]
-         [y][y][b]
-         [y][y][o]
-[g][r][r][g][g][w][b][r][r][y][o][o]
-[o][r][r][g][g][y][o][o][g][w][b][b]
-[o][b][b][r][r][y][o][o][g][w][b][b]
-         [w][w][g]
-         [w][w][g]
-         [y][y][r]
-
-
-Step 2:
-         [w][w][w]
-         [y][y][y]
-         [y][y][y]
-[g][r][r][g][g][g][o][o][b][o][o][o]
-[o][r][r][g][g][g][o][o][r][b][b][b]
-[o][b][b][r][r][r][g][g][r][b][b][b]
-         [w][w][w]
-         [w][w][w]
-         [y][y][y]
-
-
-Step 3:
-         [y][y][y]
-         [y][y][y]
-         [y][y][y]
-[r][r][r][g][g][g][o][o][o][b][b][b]
-[r][r][r][g][g][g][o][o][o][b][b][b]
-[b][b][b][r][r][r][g][g][g][o][o][o]
-         [w][w][w]
-         [w][w][w]
-         [w][w][w]
-
-
-Step 4:
          [y][y][y]
          [y][y][y]
          [y][y][y]
