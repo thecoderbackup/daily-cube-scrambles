@@ -1,40 +1,40 @@
-Scramble (3 moves): D' R' B
+Scramble (3 moves): F D U
 
 Scrambled Cube:
-         [b][b][b]
-         [y][y][b]
-         [y][y][b]
-[r][r][r][g][g][y][o][o][o][w][w][w]
-[y][r][r][g][g][y][o][o][w][r][b][b]
-[y][g][g][o][o][y][o][o][w][r][b][b]
-         [w][w][g]
-         [w][w][g]
-         [r][r][g]
+         [r][y][y]
+         [r][y][y]
+         [r][y][y]
+[g][g][g][y][o][o][b][b][b][r][r][w]
+[r][r][w][g][g][g][y][o][o][b][b][b]
+[b][b][b][r][r][w][g][g][g][y][o][o]
+         [w][w][o]
+         [w][w][o]
+         [w][w][o]
 
 
-Solution (3 moves): B' R D
+Solution (3 moves): D' U' F'
 
 Step-by-Step Solution:
 Step 1:
-         [y][y][r]
-         [y][y][b]
-         [y][y][b]
-[r][r][r][g][g][y][o][o][b][w][b][b]
-[r][r][r][g][g][y][o][o][b][w][b][b]
-[g][g][g][o][o][y][o][o][b][w][r][r]
-         [w][w][g]
-         [w][w][g]
-         [w][w][o]
+         [r][y][y]
+         [r][y][y]
+         [r][y][y]
+[g][g][g][y][o][o][b][b][b][r][r][w]
+[r][r][w][g][g][g][y][o][o][b][b][b]
+[r][r][w][g][g][g][y][o][o][b][b][b]
+         [o][o][o]
+         [w][w][w]
+         [w][w][w]
 
 
 Step 2:
          [y][y][y]
          [y][y][y]
-         [y][y][y]
-[r][r][r][g][g][g][o][o][o][b][b][b]
-[r][r][r][g][g][g][o][o][o][b][b][b]
-[g][g][g][o][o][o][b][b][b][r][r][r]
-         [w][w][w]
+         [r][r][r]
+[r][r][w][g][g][g][y][o][o][b][b][b]
+[r][r][w][g][g][g][y][o][o][b][b][b]
+[r][r][w][g][g][g][y][o][o][b][b][b]
+         [o][o][o]
          [w][w][w]
          [w][w][w]
 
