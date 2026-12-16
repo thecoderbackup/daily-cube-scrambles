@@ -1,17 +1,737 @@
-Scramble (0 moves): 
+Scramble (25 moves): U F L U2 F F' D' D' D D B2 D' U L D' R F U' D B U' D F2 L2 F2
 
 Scrambled Cube:
-         [y][y][y]
-         [y][y][y]
-         [y][y][y]
-[r][r][r][g][g][g][o][o][o][b][b][b]
-[r][r][r][g][g][g][o][o][o][b][b][b]
-[r][r][r][g][g][g][o][o][o][b][b][b]
-         [w][w][w]
-         [w][w][w]
-         [w][w][w]
+         [w][r][y]
+         [g][y][b]
+         [y][y][r]
+[r][o][b][r][b][g][y][o][g][o][y][g]
+[b][r][r][g][g][y][o][o][w][r][b][r]
+[b][w][o][w][g][o][b][o][o][y][g][w]
+         [g][y][w]
+         [b][w][w]
+         [r][w][b]
 
 
-Solution (0 moves): 
+Solution (60 moves): D F' B' R' D2 B D' F' U F R U R' L' U L U2 B U B' L U' L' B' U B U2 B' U' B U F U' F' U F U' F' U2 F U F' U F' L F L' F U2 F' U' F2 R2 F L F' R2 F L' F
 
 Step-by-Step Solution:
+Step 1:
+         [w][r][y]
+         [g][y][b]
+         [y][y][r]
+[r][o][b][r][b][g][y][o][g][o][y][g]
+[b][r][r][g][g][y][o][o][w][r][b][r]
+[y][g][w][b][w][o][w][g][o][b][o][o]
+         [r][b][g]
+         [w][w][y]
+         [b][w][w]
+
+
+Step 2:
+         [w][r][y]
+         [g][y][b]
+         [y][o][w]
+[r][o][r][g][y][o][g][o][g][o][y][g]
+[b][r][y][b][g][w][b][o][w][r][b][r]
+[y][g][y][r][g][b][r][g][o][b][o][o]
+         [b][r][w]
+         [w][w][y]
+         [b][w][w]
+
+
+Step 3:
+         [y][b][r]
+         [g][y][b]
+         [y][o][w]
+[b][o][r][g][y][o][g][o][w][g][r][o]
+[w][r][y][b][g][w][b][o][r][y][b][o]
+[w][g][y][r][g][b][r][g][y][o][r][b]
+         [b][r][w]
+         [w][w][y]
+         [o][w][g]
+
+
+Step 4:
+         [y][b][o]
+         [g][y][y]
+         [y][o][g]
+[b][o][r][g][y][r][w][r][y][g][r][o]
+[w][r][y][b][g][b][o][o][g][y][b][o]
+[w][g][y][r][g][w][g][b][r][w][r][b]
+         [b][r][o]
+         [w][w][w]
+         [o][w][b]
+
+
+Step 5:
+         [y][b][o]
+         [g][y][y]
+         [y][o][g]
+[b][o][r][g][y][r][w][r][y][g][r][o]
+[w][r][y][b][g][b][o][o][g][y][b][o]
+[g][b][r][w][r][b][w][g][y][r][g][w]
+         [b][w][o]
+         [w][w][w]
+         [o][r][b]
+
+
+Step 6:
+         [y][g][y]
+         [g][y][y]
+         [y][o][g]
+[o][o][r][g][y][r][w][r][b][r][y][g]
+[b][r][y][b][g][b][o][o][r][g][b][r]
+[y][b][r][w][r][b][w][g][o][w][o][o]
+         [b][w][o]
+         [w][w][w]
+         [b][w][g]
+
+
+Step 7:
+         [y][g][y]
+         [g][y][y]
+         [y][o][g]
+[o][o][r][g][y][r][w][r][b][r][y][g]
+[b][r][y][b][g][b][o][o][r][g][b][r]
+[w][r][b][w][g][o][w][o][o][y][b][r]
+         [o][w][g]
+         [w][w][w]
+         [b][w][b]
+
+
+Step 8:
+         [y][g][y]
+         [g][y][y]
+         [w][o][w]
+[o][o][g][r][b][o][g][r][b][r][y][g]
+[b][r][o][y][g][g][w][o][r][g][b][r]
+[w][r][y][g][b][w][o][o][o][y][b][r]
+         [r][y][b]
+         [w][w][w]
+         [b][w][b]
+
+
+Step 9:
+         [w][g][y]
+         [o][y][g]
+         [w][y][y]
+[r][b][o][g][r][b][r][y][g][o][o][g]
+[b][r][o][y][g][g][w][o][r][g][b][r]
+[w][r][y][g][b][w][o][o][o][y][b][r]
+         [r][y][b]
+         [w][w][w]
+         [b][w][b]
+
+
+Step 10:
+         [w][g][y]
+         [o][y][g]
+         [y][o][o]
+[r][b][r][g][y][g][w][y][g][o][o][g]
+[b][r][y][b][g][r][y][o][r][g][b][r]
+[w][r][b][w][g][b][y][o][o][y][b][r]
+         [o][w][r]
+         [w][w][w]
+         [b][w][b]
+
+
+Step 11:
+         [w][g][g]
+         [o][y][r]
+         [y][o][b]
+[r][b][r][g][y][r][y][y][w][o][o][g]
+[b][r][y][b][g][w][o][o][y][g][b][r]
+[w][r][b][w][g][b][o][r][g][y][b][r]
+         [o][w][y]
+         [w][w][g]
+         [b][w][o]
+
+
+Step 12:
+         [y][o][w]
+         [o][y][g]
+         [b][r][g]
+[g][y][r][y][y][w][o][o][g][r][b][r]
+[b][r][y][b][g][w][o][o][y][g][b][r]
+[w][r][b][w][g][b][o][r][g][y][b][r]
+         [o][w][y]
+         [w][w][g]
+         [b][w][o]
+
+
+Step 13:
+         [y][o][y]
+         [o][y][g]
+         [b][r][r]
+[g][y][r][y][y][w][g][y][g][o][b][r]
+[b][r][y][b][g][g][o][o][r][g][b][r]
+[w][r][b][w][g][g][o][o][o][y][b][r]
+         [o][w][w]
+         [w][w][w]
+         [b][w][b]
+
+
+Step 14:
+         [y][o][y]
+         [b][y][g]
+         [w][r][r]
+[r][y][b][o][y][w][g][y][g][o][b][b]
+[y][r][r][w][g][g][o][o][r][g][b][o]
+[g][b][w][b][g][g][o][o][o][y][b][y]
+         [r][w][w]
+         [r][w][w]
+         [r][w][b]
+
+
+Step 15:
+         [w][b][y]
+         [r][y][o]
+         [r][g][y]
+[o][y][w][g][y][g][o][b][b][r][y][b]
+[y][r][r][w][g][g][o][o][r][g][b][o]
+[g][b][w][b][g][g][o][o][o][y][b][y]
+         [r][w][w]
+         [r][w][w]
+         [r][w][b]
+
+
+Step 16:
+         [y][b][y]
+         [o][y][o]
+         [b][g][y]
+[g][y][o][w][y][g][o][b][b][r][y][r]
+[b][r][y][r][g][g][o][o][r][g][b][r]
+[w][r][w][r][g][g][o][o][o][y][b][r]
+         [g][w][w]
+         [w][w][w]
+         [b][w][b]
+
+
+Step 17:
+         [y][g][b]
+         [o][y][o]
+         [y][b][y]
+[o][b][b][r][y][r][g][y][o][w][y][g]
+[b][r][y][r][g][g][o][o][r][g][b][r]
+[w][r][w][r][g][g][o][o][o][y][b][r]
+         [g][w][w]
+         [w][w][w]
+         [b][w][b]
+
+
+Step 18:
+         [o][r][o]
+         [o][y][o]
+         [y][b][y]
+[b][b][b][r][y][r][g][y][b][y][g][w]
+[g][r][y][r][g][g][o][o][w][b][b][y]
+[y][r][w][r][g][g][o][o][b][r][r][g]
+         [g][w][w]
+         [w][w][w]
+         [o][b][w]
+
+
+Step 19:
+         [y][o][o]
+         [b][y][r]
+         [y][o][o]
+[r][y][r][g][y][b][y][g][w][b][b][b]
+[g][r][y][r][g][g][o][o][w][b][b][y]
+[y][r][w][r][g][g][o][o][b][r][r][g]
+         [g][w][w]
+         [w][w][w]
+         [o][b][w]
+
+
+Step 20:
+         [y][g][r]
+         [b][y][r]
+         [y][o][o]
+[o][y][r][g][y][b][y][g][y][b][y][g]
+[b][r][y][r][g][g][o][o][o][b][b][r]
+[w][r][w][r][g][g][o][o][o][b][b][r]
+         [g][w][w]
+         [w][w][w]
+         [b][w][w]
+
+
+Step 21:
+         [r][g][r]
+         [r][y][r]
+         [g][o][o]
+[w][b][o][y][y][b][y][g][y][b][y][b]
+[r][r][y][b][g][g][o][o][o][b][b][w]
+[w][y][r][y][g][g][o][o][o][b][b][g]
+         [g][w][w]
+         [r][w][w]
+         [r][w][w]
+
+
+Step 22:
+         [r][r][o]
+         [g][y][o]
+         [r][r][g]
+[b][y][b][w][b][o][y][y][b][y][g][y]
+[r][r][y][b][g][g][o][o][o][b][b][w]
+[w][y][r][y][g][g][o][o][o][b][b][g]
+         [g][w][w]
+         [r][w][w]
+         [r][w][w]
+
+
+Step 23:
+         [w][r][o]
+         [b][y][o]
+         [y][r][g]
+[b][y][r][g][b][o][y][y][b][y][g][r]
+[y][r][y][r][g][g][o][o][o][b][b][g]
+[b][r][w][r][g][g][o][o][o][b][b][r]
+         [g][w][w]
+         [w][w][w]
+         [y][w][w]
+
+
+Step 24:
+         [b][y][b]
+         [b][y][o]
+         [y][r][g]
+[y][y][r][g][b][o][y][y][w][r][g][r]
+[w][r][y][r][g][g][o][o][r][g][b][b]
+[w][r][w][r][g][g][o][o][o][y][b][b]
+         [g][w][w]
+         [w][w][w]
+         [o][o][b]
+
+
+Step 25:
+         [y][b][b]
+         [r][y][y]
+         [g][o][b]
+[g][b][o][y][y][w][r][g][r][y][y][r]
+[w][r][y][r][g][g][o][o][r][g][b][b]
+[w][r][w][r][g][g][o][o][o][y][b][b]
+         [g][w][w]
+         [w][w][w]
+         [o][o][b]
+
+
+Step 26:
+         [r][r][o]
+         [r][y][y]
+         [g][o][b]
+[b][b][o][y][y][w][r][g][b][y][g][y]
+[b][r][y][r][g][g][o][o][o][b][b][y]
+[y][r][w][r][g][g][o][o][o][b][b][r]
+         [g][w][w]
+         [w][w][w]
+         [g][w][w]
+
+
+Step 27:
+         [b][o][g]
+         [y][y][r]
+         [o][r][r]
+[r][g][b][y][g][y][b][b][o][y][y][w]
+[b][r][y][r][g][g][o][o][o][b][b][y]
+[y][r][w][r][g][g][o][o][o][b][b][r]
+         [g][w][w]
+         [w][w][w]
+         [g][w][w]
+
+
+Step 28:
+         [y][b][r]
+         [y][y][r]
+         [o][r][r]
+[g][g][b][y][g][y][b][b][b][w][y][r]
+[w][r][y][r][g][g][o][o][o][y][b][b]
+[w][r][w][r][g][g][o][o][g][y][b][b]
+         [g][w][w]
+         [w][w][w]
+         [o][o][o]
+
+
+Step 29:
+         [r][r][r]
+         [b][y][r]
+         [y][y][o]
+[w][y][r][g][g][b][y][g][y][b][b][b]
+[w][r][y][r][g][g][o][o][o][y][b][b]
+[w][r][w][r][g][g][o][o][g][y][b][b]
+         [g][w][w]
+         [w][w][w]
+         [o][o][o]
+
+
+Step 30:
+         [y][o][g]
+         [b][y][r]
+         [y][y][o]
+[r][y][r][g][g][b][y][g][o][y][y][b]
+[r][r][y][r][g][g][o][o][o][b][b][b]
+[r][r][w][r][g][g][o][o][o][b][b][b]
+         [g][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 31:
+         [y][b][y]
+         [y][y][o]
+         [o][r][g]
+[g][g][b][y][g][o][y][y][b][r][y][r]
+[r][r][y][r][g][g][o][o][o][b][b][b]
+[r][r][w][r][g][g][o][o][o][b][b][b]
+         [g][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 32:
+         [y][b][y]
+         [y][y][o]
+         [w][y][b]
+[g][g][g][r][r][y][o][y][b][r][y][r]
+[r][r][w][g][g][g][r][o][o][b][b][b]
+[r][r][w][g][g][o][g][o][o][b][b][b]
+         [o][o][y]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 33:
+         [y][o][b]
+         [b][y][y]
+         [y][y][w]
+[r][y][r][g][g][g][r][r][y][o][y][b]
+[r][r][w][g][g][g][r][o][o][b][b][b]
+[r][r][w][g][g][o][g][o][o][b][b][b]
+         [o][o][y]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 34:
+         [y][o][b]
+         [b][y][y]
+         [r][r][g]
+[r][y][w][g][g][o][y][r][y][o][y][b]
+[r][r][y][g][g][g][o][o][o][b][b][b]
+[r][r][y][g][g][g][o][o][o][b][b][b]
+         [r][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 35:
+         [r][b][y]
+         [r][y][o]
+         [g][y][b]
+[g][g][o][y][r][y][o][y][b][r][y][w]
+[r][r][y][g][g][g][o][o][o][b][b][b]
+[r][r][y][g][g][g][o][o][o][b][b][b]
+         [r][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 36:
+         [r][b][y]
+         [r][y][o]
+         [y][y][o]
+[g][g][r][g][g][y][g][y][b][r][y][w]
+[r][r][w][g][g][r][y][o][o][b][b][b]
+[r][r][w][g][g][y][b][o][o][b][b][b]
+         [o][o][o]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 37:
+         [y][o][o]
+         [b][y][y]
+         [r][r][y]
+[r][y][w][g][g][r][g][g][y][g][y][b]
+[r][r][w][g][g][r][y][o][o][b][b][b]
+[r][r][w][g][g][y][b][o][o][b][b][b]
+         [o][o][o]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 38:
+         [y][o][o]
+         [b][y][y]
+         [g][y][b]
+[r][y][y][r][r][y][o][g][y][g][y][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+         [w][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 39:
+         [b][y][g]
+         [y][y][b]
+         [o][o][y]
+[o][g][y][g][y][b][r][y][y][r][r][y]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+         [w][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 40:
+         [b][y][g]
+         [y][y][b]
+         [r][r][y]
+[o][g][w][g][g][g][o][y][y][r][r][y]
+[r][r][w][g][g][y][o][o][o][b][b][b]
+[r][r][w][g][g][b][y][o][o][b][b][b]
+         [o][o][r]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 41:
+         [r][y][b]
+         [r][y][y]
+         [y][b][g]
+[g][g][g][o][y][y][r][r][y][o][g][w]
+[r][r][w][g][g][y][o][o][o][b][b][b]
+[r][r][w][g][g][b][y][o][o][b][b][b]
+         [o][o][r]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 42:
+         [r][y][b]
+         [r][y][y]
+         [r][o][y]
+[g][g][g][y][y][b][r][r][y][o][g][w]
+[r][r][b][y][g][g][o][o][o][b][b][b]
+[r][r][y][o][g][g][o][o][o][b][b][b]
+         [g][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 43:
+         [r][r][r]
+         [o][y][y]
+         [y][y][b]
+[y][y][b][r][r][y][o][g][w][g][g][g]
+[r][r][b][y][g][g][o][o][o][b][b][b]
+[r][r][y][o][g][g][o][o][o][b][b][b]
+         [g][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 44:
+         [r][r][r]
+         [o][y][y]
+         [o][o][o]
+[y][y][b][y][g][g][w][g][w][g][g][g]
+[r][r][y][r][g][g][w][o][o][b][b][b]
+[r][r][y][r][y][o][g][o][o][b][b][b]
+         [b][b][y]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 45:
+         [b][r][r]
+         [b][y][y]
+         [g][o][o]
+[r][r][y][r][g][g][w][g][w][g][g][w]
+[r][r][y][o][g][g][w][o][o][b][b][w]
+[y][y][b][o][y][o][g][o][o][b][b][b]
+         [y][b][y]
+         [r][w][w]
+         [r][w][w]
+
+
+Step 46:
+         [b][r][r]
+         [b][y][y]
+         [b][y][y]
+[r][r][y][o][o][r][g][g][w][g][g][w]
+[r][r][b][y][g][g][o][o][o][b][b][w]
+[y][y][y][o][g][g][o][o][o][b][b][b]
+         [g][w][w]
+         [r][w][w]
+         [r][w][w]
+
+
+Step 47:
+         [o][r][r]
+         [y][y][y]
+         [o][y][y]
+[y][b][y][g][o][r][g][g][w][g][g][b]
+[r][r][y][r][g][g][o][o][o][b][b][b]
+[r][r][y][r][g][g][o][o][o][b][b][b]
+         [b][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 48:
+         [o][r][r]
+         [y][y][y]
+         [y][y][y]
+[y][b][b][r][r][g][o][g][w][g][g][b]
+[r][r][w][g][g][o][y][o][o][b][b][b]
+[r][r][w][g][g][r][y][o][o][b][b][b]
+         [o][o][g]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 49:
+         [y][y][y]
+         [y][y][y]
+         [r][r][o]
+[o][g][w][g][g][b][y][b][b][r][r][g]
+[r][r][w][g][g][o][y][o][o][b][b][b]
+[r][r][w][g][g][r][y][o][o][b][b][b]
+         [o][o][g]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 50:
+         [y][y][y]
+         [y][y][y]
+         [y][y][y]
+[o][g][o][b][o][r][g][b][b][r][r][g]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+         [w][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 51:
+         [y][y][y]
+         [y][y][y]
+         [y][y][y]
+[r][r][g][o][g][o][b][o][r][g][b][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+         [w][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 52:
+         [y][y][y]
+         [y][y][y]
+         [w][w][w]
+[r][r][o][g][g][g][r][o][r][g][b][b]
+[r][r][o][g][g][g][r][o][o][b][b][b]
+[r][r][b][o][g][o][g][o][o][b][b][b]
+         [y][y][y]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 53:
+         [y][y][y]
+         [y][y][w]
+         [w][w][w]
+[r][r][o][g][g][b][o][o][g][o][b][b]
+[r][r][o][g][g][b][o][o][r][g][b][b]
+[r][r][b][o][g][g][r][o][r][g][b][b]
+         [y][y][y]
+         [w][w][y]
+         [w][w][w]
+
+
+Step 54:
+         [y][y][y]
+         [y][y][w]
+         [b][o][o]
+[r][r][y][o][g][g][w][o][g][o][b][b]
+[r][r][y][g][g][g][w][o][r][g][b][b]
+[r][r][y][g][b][b][w][o][r][g][b][b]
+         [r][o][o]
+         [w][w][y]
+         [w][w][w]
+
+
+Step 55:
+         [b][y][y]
+         [b][y][w]
+         [b][o][o]
+[r][r][r][y][g][g][w][o][g][o][b][w]
+[r][r][r][y][g][g][w][o][r][g][b][w]
+[y][y][y][b][b][b][w][o][r][g][b][r]
+         [o][o][o]
+         [g][w][y]
+         [g][w][w]
+
+
+Step 56:
+         [b][y][y]
+         [b][y][w]
+         [w][w][w]
+[r][r][o][g][g][b][o][o][g][o][b][w]
+[r][r][o][g][g][b][o][o][r][g][b][w]
+[y][y][b][y][y][b][o][o][r][g][b][r]
+         [r][r][y]
+         [g][w][y]
+         [g][w][w]
+
+
+Step 57:
+         [b][y][y]
+         [b][y][y]
+         [w][w][w]
+[r][r][o][g][g][g][r][o][o][b][b][w]
+[r][r][o][g][g][g][r][o][o][b][b][w]
+[y][y][b][y][y][o][g][o][o][b][b][r]
+         [r][r][y]
+         [g][w][w]
+         [g][w][w]
+
+
+Step 58:
+         [b][y][y]
+         [b][y][y]
+         [b][o][o]
+[r][r][r][y][g][g][w][o][o][b][b][w]
+[r][r][r][y][g][g][w][o][o][b][b][w]
+[y][y][y][o][g][g][w][o][o][b][b][r]
+         [g][r][r]
+         [g][w][w]
+         [g][w][w]
+
+
+Step 59:
+         [y][y][y]
+         [y][y][y]
+         [o][o][o]
+[r][r][y][g][g][g][w][o][o][b][b][b]
+[r][r][y][g][g][g][w][o][o][b][b][b]
+[r][r][y][g][g][g][w][o][o][b][b][b]
+         [r][r][r]
+         [w][w][w]
+         [w][w][w]
+
+
+Step 60:
+         [y][y][y]
+         [y][y][y]
+         [y][y][y]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+[r][r][r][g][g][g][o][o][o][b][b][b]
+         [w][w][w]
+         [w][w][w]
+         [w][w][w]
+
+
